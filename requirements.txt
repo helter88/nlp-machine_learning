@@ -1,0 +1,8 @@
+pandas
+matplotlib
+jupyter
+scikit-learn
+spacy
+openpyxl
+numpy
+vaderSentiment
